@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>It's Beef Wellington — Official Site</title>
+  <meta name="description" content="Wellington Nascimento — wellness, brand strategy, LGBTQIA+ advocacy, and creative projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{ --bg:#0f1220; --card:#151a2d; --text:#f4f6fb; --muted:#aab1c6; --accent:#67e8f9; --accent2:#a78bfa; }
+    *{ box-sizing:border-box }
+    html,body{ margin:0; padding:0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji"; background:radial-gradient(1200px 600px at 80% -10%, rgba(103,232,249,0.2), transparent 50%), radial-gradient(900px 500px at -10% -10%, rgba(167,139,250,0.18), transparent 55%), var(--bg); color:var(--text); }
+    a{ color:var(--accent); text-decoration:none }
+    a:hover{ text-decoration:underline }
+    .container{ max-width:1080px; margin:0 auto; padding:24px }
+    header{ display:flex; align-items:center; justify-content:space-between; padding:12px 0 }
+    .brand{ display:flex; align-items:center; gap:12px; font-weight:800; letter-spacing:.3px }
+    .brand .dot{ width:10px; height:10px; background:linear-gradient(135deg,var(--accent),var(--accent2)); border-radius:50% }
+    nav{ display:flex; gap:18px; font-weight:600 }
+    nav a{ color:var(--text); opacity:.85 }
+    nav a:hover{ opacity:1 }
+    .hero{ display:grid; grid-template-columns:1.2fr .8fr; gap:28px; align-items:center; padding:72px 0 36px 0 }
+    .card{ background:linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02)); border:1px solid rgba(255,255,255,0.08); border-radius:24px; padding:28px; box-shadow:0 10px 30px rgba(0,0,0,0.25) }
+    h1{ font-size:52px; line-height:1.04; margin:0 0 12px 0 }
+    .subtitle{ color:var(--muted); font-size:18px; line-height:1.6; margin-bottom:18px }
+    .cta{ display:flex; gap:12px; flex-wrap:wrap }
+    .btn{ padding:14px 18px; border-radius:14px; font-weight:700; border:1px solid transparent; transition:transform .08s ease }
+    .btn.primary{ background:linear-gradient(135deg,var(--accent),var(--accent2)); color:#0e0f1a }
+    .btn.secondary{ background:transparent; border-color:rgba(255,255,255,0.12); color:var(--text) }
+    .btn:active{ transform:translateY(1px) }
+    .badge{ display:inline-block; padding:8px 12px; border:1px dashed rgba(255,255,255,0.2); border-radius:999px; color:var(--muted); margin-bottom:12px; font-size:12px; letter-spacing:.4px; text-transform:uppercase }
+    .features{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:18px }
+    .feature{ background:var(--card); border:1px solid rgba(255,255,255,0.06); border-radius:18px; padding:18px }
+    .feature h3{ margin:0 0 6px 0; font-size:18px }
+    .section{ padding:56px 0 }
+    h2{ font-size:32px; margin:0 0 12px 0 }
+    .grid-2{ display:grid; grid-template-columns:1fr 1fr; gap:24px }
+    .list{ margin:0; padding-left:18px; line-height:1.9 }
+    .socials{ display:flex; gap:12px; flex-wrap:wrap }
+    .chip{ background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1); padding:10px 12px; border-radius:999px }
+    footer{ padding:40px 0; color:var(--muted); font-size:14px; border-top:1px solid rgba(255,255,255,0.06) }
+    .contact-card input, .contact-card textarea{ width:100%; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.12); color:var(--text); border-radius:12px; padding:12px 14px; margin-top:8px }
+    .contact-card label{ font-size:14px; color:var(--muted) }
+    .contact-card button{ margin-top:10px }
+    @media (max-width: 880px){ .hero{ grid-template-columns:1fr; } .features{ grid-template-columns:1fr; } .grid-2{ grid-template-columns:1fr;} h1{ font-size:40px } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand"><span class="dot"></span> It's Beef Wellington</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <div class="badge">Official Site</div>
+        <h1>Wellington Nascimento</h1>
+        <p class="subtitle">Brand strategist • Sexual wellness coach • LGBTQIA+ advocate. I help people and brands grow with empathy, evidence, and a little sparkle.</p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Book a consult</a>
+          <a class="btn secondary" href="#services">See what I do</a>
+        </div>
+        <div class="features">
+          <div class="feature"><h3>Wellness Coaching</h3><p class="subtitle">Personalized programs for body, mind, and sexual wellbeing.</p></div>
+          <div class="feature"><h3>Brand Strategy</h3><p class="subtitle">Campaigns and partnerships that authentically reach queer audiences.</p></div>
+          <div class="feature"><h3>Speaking & Workshops</h3><p class="subtitle">Talks and trainings on inclusivity, wellness, and community.</p></div>
+        </div>
+      </div>
+      <div class="card">
+        <h2 style="margin-top:0;">As seen in / worked with</h2>
+        <p class="subtitle">Add logos here (drag PNGs into this card). Examples: One Magical Weekend, Perfect Fit Brand, Center on Halsted, etc.</p>
+        <div class="socials">
+          <a class="chip" href="https://www.instagram.com/beefpicanha" target="_blank" rel="noopener">Instagram</a>
+          <a class="chip" href="https://www.linkedin.com/in/beefwellington" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="chip" href="mailto:welly@welly.one">Email</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="grid-2">
+        <div class="card">
+          <h2>About Welly</h2>
+          <p class="subtitle">Brazilian-born, Orlando-based. I blend wellness science, brand ops, and culture to help people feel good and brands do good.</p>
+          <ul class="list">
+            <li>10+ years across wellness & adult industry</li>
+            <li>Programs: Insight SeXions™, TransCend with Welly™</li>
+            <li>Creator of Neurodivergence™ mindset framework</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Highlights</h2>
+          <ul class="list">
+            <li>Ambassador & brand manager roles</li>
+            <li>Workshops for inclusive sexual wellness</li>
+            <li>Community initiatives and event activations</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="grid-2">
+        <div class="card">
+          <h2>1:1 & Team Services</h2>
+          <ul class="list">
+            <li>30-min consult: vibe check & plan</li>
+            <li>Brand strategy sprints (2–4 weeks)</li>
+            <li>Staff training for sex toy retailers</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Packages</h2>
+          <ul class="list">
+            <li>Launch Lite (landing page + booking setup)</li>
+            <li>Content Starter (3 reels + captions)</li>
+            <li>Event Activation (pop-up + ambassador kit)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="grid-2">
+        <div class="card contact-card">
+          <h2>Say hello</h2>
+          <form action="mailto:welly@welly.one" method="post" enctype="text/plain">
+            <label>Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>Email
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>Message
+              <textarea name="message" rows="5" placeholder="How can I help?" required></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send</button>
+          </form>
+          <p class="subtitle">Prefer DMs? Hit me on Instagram.</p>
+        </div>
+        <div class="card">
+          <h2>Booking</h2>
+          <p class="subtitle">If you already use Calendly, TidyCal, or Google Calendar, add your link here for instant booking.</p>
+          <p class="subtitle"><strong>Example:</strong> <a href="#">calendly.com/welly/intro</a></p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container" style="padding:0">
+        © <span id="y"></span> It's Beef Wellington • Orlando, FL
+      </div>
+    </footer>
+  </div>
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
